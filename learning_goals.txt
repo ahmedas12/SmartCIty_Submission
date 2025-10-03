@@ -1,0 +1,3 @@
+Backend is used to work and connect the server to the computer.
+In a restaurant there is a kitchen where all the works are going which the customers cannot see similarly backend is like the kitchen for the computers.
+It is used to do all the manual things to show up in the computers.
